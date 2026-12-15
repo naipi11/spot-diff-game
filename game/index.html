@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23161d33'/%3E%3Ccircle cx='5.5' cy='8' r='3' fill='%23ffb84d'/%3E%3Ccircle cx='10.5' cy='8' r='3' fill='none' stroke='%235eead4' stroke-width='1.6'/%3E%3C/svg%3E">
+<title>Twin Lanterns — 12 Worlds, 180 Differences, 5 Ways a Picture Lies</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b0f1e; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+          background: radial-gradient(1200px 720px at 50% 36%, #1c2747 0%, #0b0f1e 72%); }
+  canvas { display: block; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px #2c3a5f; border-radius: 8px;
+           cursor: crosshair; touch-action: manipulation; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
